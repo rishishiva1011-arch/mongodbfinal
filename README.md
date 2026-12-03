@@ -209,10 +209,9 @@ db.products.deleteOne({
 <img width="1419" height="1065" alt="image" src="https://github.com/user-attachments/assets/3a05d043-3c52-4fe6-936f-aec2145973a7" />
 
 
-### After updating the Laptop price
+### After updating the products collection
 
-<img width="1419" height="1065" alt="image" src="https://github.com/user-attachments/assets/945cf07b-0003-41fd-9468-7b8515283550" />
-
+<<img width="903" height="2007" alt="image" src="https://github.com/user-attachments/assets/e419ea55-a40b-47b9-a724-b787a0541565" />
 
 ### After deleting Keyboard
 
